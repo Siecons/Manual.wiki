@@ -22,4 +22,4 @@ cios del MICONS (PRECONS).
 * (Correo: david.montano.rosabal@gmail.com)
 
 ### _Arq._ Luis Angel Montano Rosabal
-* (Correo: montanorosabal@gmail.com)1. 
+* (Correo: montanorosabal@gmail.com) 
