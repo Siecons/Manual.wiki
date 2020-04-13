@@ -1,1 +1,1 @@
-Welcome to the Manual wiki!
+![](https://github.com/Siecons/Manual/blob/master/826d879e-3c67-4432-b509-df9f1615d74a%20(1).jpeg)
